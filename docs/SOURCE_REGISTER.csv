@@ -1,0 +1,3 @@
+source_id,source_name,url,owner,purpose,permission_evidence,access_route,content_type,check_date,status,notes
+tgju-001,TGJU,https://www.tgju.org,TGJU (Tehran Gold & Jewelry Network),Gold/currency rates and approved domain pages,URL provided by instructor on 2026-12-28,fixture (live crawler route not yet confirmed),HTML,2026-12-28,approved,Use fixture until live route confirmed
+estjt-001,Estjt,https://www.estjt.ir,Tehran Gold & Jewelry Union,Approved gold/jewelry notices and rates,URL provided by instructor on 2026-12-28,fixture (live crawler route not yet confirmed),HTML,2026-12-28,approved,Use fixture until live route confirmed
