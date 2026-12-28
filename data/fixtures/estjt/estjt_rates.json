@@ -1,0 +1,83 @@
+{
+  "fixture_id": "estjt_rates_v1",
+  "created_at": "2026-12-28T12:00:00+00:00",
+  "source": "Estjt",
+  "source_url": "https://www.estjt.ir",
+  "access_mode": "fixture",
+  "notes": "Sample rates captured from Estjt homepage on 2026-12-28. Not live. Unit is Toman unless noted.",
+  "source_last_updated": "۷ دی ۱۴۰۵ - ۱۸:۰۹:۰۲",
+  "rates": [
+    {
+      "item": "gold_ounce",
+      "label_fa": "انس طلا",
+      "value": 3586,
+      "unit": "usd_per_ounce",
+      "market": "جهانی",
+      "retrieved_at": "2026-12-28T12:00:00+00:00",
+      "parse_status": "ok"
+    },
+    {
+      "item": "mesghal_tehran",
+      "label_fa": "مظنه تهران",
+      "value": 106670000,
+      "unit": "toman",
+      "market": "تهران",
+      "retrieved_at": "2026-12-28T12:00:00+00:00",
+      "parse_status": "ok"
+    },
+    {
+      "item": "gold_18k",
+      "label_fa": "طلا ۱۸ عیار",
+      "value": 24624900,
+      "unit": "toman",
+      "market": "تهران",
+      "retrieved_at": "2026-12-28T12:00:00+00:00",
+      "parse_status": "ok"
+    },
+    {
+      "item": "gold_24k",
+      "label_fa": "طلای ۲۴ عیار",
+      "value": 32829000,
+      "unit": "toman",
+      "market": "تهران",
+      "retrieved_at": "2026-12-28T12:00:00+00:00",
+      "parse_status": "ok"
+    },
+    {
+      "item": "coin_new",
+      "label_fa": "سکه طرح جدید",
+      "value": 248900000,
+      "unit": "toman",
+      "market": "تهران",
+      "retrieved_at": "2026-12-28T12:00:00+00:00",
+      "parse_status": "ok"
+    },
+    {
+      "item": "coin_half",
+      "label_fa": "نیم سکه",
+      "value": 128200000,
+      "unit": "toman",
+      "market": "تهران",
+      "retrieved_at": "2026-12-28T12:00:00+00:00",
+      "parse_status": "ok"
+    },
+    {
+      "item": "coin_quarter",
+      "label_fa": "ربع سکه",
+      "value": 71300000,
+      "unit": "toman",
+      "market": "تهران",
+      "retrieved_at": "2026-12-28T12:00:00+00:00",
+      "parse_status": "ok"
+    },
+    {
+      "item": "coin_gerami",
+      "label_fa": "سکه گرمی",
+      "value": 36000000,
+      "unit": "toman",
+      "market": "تهران",
+      "retrieved_at": "2026-12-28T12:00:00+00:00",
+      "parse_status": "ok"
+    }
+  ]
+}
