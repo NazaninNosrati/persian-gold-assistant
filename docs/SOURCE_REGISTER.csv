@@ -1,3 +1,7 @@
-source_id,source_name,url,owner,purpose,permission_evidence,access_route,content_type,check_date,status,notes
-tgju-001,TGJU,https://www.tgju.org,TGJU (Tehran Gold & Jewelry Network),Gold/currency rates and approved domain pages,URL provided by instructor on 2026-12-28,fixture (live crawler route not yet confirmed),HTML,2026-12-28,approved,Use fixture until live route confirmed
-estjt-001,Estjt,https://www.estjt.ir,Tehran Gold & Jewelry Union,Approved gold/jewelry notices and rates,URL provided by instructor on 2026-12-28,fixture (live crawler route not yet confirmed),HTML,2026-12-28,approved,Use fixture until live route confirmed
+source_id,owner,url,purpose,permission_evidence,access_route,content_type,check_date,permission_status
+estjt-live,Estjt,https://www.estjt.ir/,real source: gold/jewelry notices,,crawler,text/html,2026-12-28,pending
+tgju-live,TGJU,https://www.tgju.org/,real source: current rates,,crawler,text/html,2026-12-28,pending
+estjt-rates-fx,Estjt (manual snapshot),fixture:data/fixtures/estjt/estjt_rates.json,rate tool fixture,"instructor unreachable; hand-transcribed numbers; permission not confirmed",fixture,application/json,2026-12-28,fixture_self_captured
+tgju-rates-fx,TGJU (manual snapshot),fixture:data/fixtures/tgju/tgju_rates.json,rate tool fixture,"instructor unreachable; hand-transcribed numbers; permission not confirmed",fixture,application/json,2026-12-28,fixture_self_captured
+estjt-karat-fx,Estjt (synthetic stand-in),fixture:data/fixtures/estjt/karat-and-purity.html,RAG KB text: purity,"instructor unreachable; self-authored synthetic text",fixture,text/html,2026-12-28,fixture_self_authored
+estjt-units-fx,Estjt (synthetic stand-in),fixture:data/fixtures/estjt/units-and-pricing.html,RAG KB text: units and pricing,"instructor unreachable; self-authored synthetic text",fixture,text/html,2026-12-28,fixture_self_authored

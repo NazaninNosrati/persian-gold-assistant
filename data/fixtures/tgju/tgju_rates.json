@@ -1,80 +1,21 @@
 {
-  "fixture_id": "tgju_rates_v1",
-  "created_at": "2026-12-28T12:00:00+00:00",
+  "fixture_id": "tgju_rates_v2",
+  "created_at": "2026-12-28T18:15:00+03:30",
   "source": "TGJU",
   "source_url": "https://www.tgju.org",
   "access_mode": "fixture",
-  "notes": "Sample rates captured from TGJU homepage on 2026-12-28. Not live. Unit is Rial unless noted.",
+  "capture_method": "manual_transcription_from_public_homepage",
+  "synthetic": false,
+  "permission_status": "not_confirmed",
+  "source_time_date_inferred": true,
+  "notes": "Values transcribed by hand from the public homepage; the page showed times only, so the date is assumed to be the capture day. Not live. Permission not yet confirmed by instructor.",
   "rates": [
-    {
-      "item": "gold_18k",
-      "label_fa": "طلای ۱۸ عیار",
-      "value": 246662000,
-      "unit": "rial",
-      "market": "تهران",
-      "retrieved_at": "2026-12-28T12:00:00+00:00",
-      "source_time": "18:09:31",
-      "parse_status": "ok"
-    },
-    {
-      "item": "gold_24k",
-      "label_fa": "طلای ۲۴ عیار",
-      "value": 328879000,
-      "unit": "rial",
-      "market": "تهران",
-      "retrieved_at": "2026-12-28T12:00:00+00:00",
-      "source_time": "18:09:31",
-      "parse_status": "ok"
-    },
-    {
-      "item": "mesghal",
-      "label_fa": "مثقال طلا",
-      "value": 1068550000,
-      "unit": "rial",
-      "market": "تهران",
-      "retrieved_at": "2026-12-28T12:00:00+00:00",
-      "source_time": "18:09:54",
-      "parse_status": "ok"
-    },
-    {
-      "item": "coin_emami",
-      "label_fa": "سکه امامی",
-      "value": 2493100000,
-      "unit": "rial",
-      "market": "تهران",
-      "retrieved_at": "2026-12-28T12:00:00+00:00",
-      "source_time": "18:09:54",
-      "parse_status": "ok"
-    },
-    {
-      "item": "usd",
-      "label_fa": "دلار",
-      "value": 2889400,
-      "unit": "rial",
-      "market": "آزاد",
-      "retrieved_at": "2026-12-28T12:00:00+00:00",
-      "source_time": "18:09:53",
-      "parse_status": "ok"
-    },
-    {
-      "item": "eur",
-      "label_fa": "یورو",
-      "value": 3094000,
-      "unit": "rial",
-      "market": "آزاد",
-      "retrieved_at": "2026-12-28T12:00:00+00:00",
-      "source_time": "18:09:32",
-      "parse_status": "ok"
-    },
-    {
-      "item": "gold_ounce",
-      "label_fa": "انس طلا",
-      "value": 3589.48,
-      "unit": "usd_per_ounce",
-      "market": "جهانی",
-      "retrieved_at": "2026-12-28T12:00:00+00:00",
-      "source_time": "18:08:57",
-      "parse_status": "ok"
-    }
+    {"item": "gold_18k",   "label_fa": "طلای ۱۸ عیار", "value": 246662000,  "unit_code": "IRR", "per": "gram",    "market": "تهران", "source_time": "2026-12-28T18:09:31+03:30"},
+    {"item": "gold_24k",   "label_fa": "طلای ۲۴ عیار", "value": 328879000,  "unit_code": "IRR", "per": "gram",    "market": "تهران", "source_time": "2026-12-28T18:09:31+03:30"},
+    {"item": "mesghal",    "label_fa": "مثقال طلا",    "value": 1068550000, "unit_code": "IRR", "per": "mesghal", "market": "تهران", "source_time": "2026-12-28T18:09:54+03:30"},
+    {"item": "coin_emami", "label_fa": "سکه امامی",    "value": 2493100000, "unit_code": "IRR", "per": "coin",    "market": "تهران", "source_time": "2026-12-28T18:09:54+03:30"},
+    {"item": "usd",        "label_fa": "دلار",         "value": 2889400,    "unit_code": "IRR", "per": "unit",    "market": "آزاد",  "source_time": "2026-12-28T18:09:53+03:30"},
+    {"item": "eur",        "label_fa": "یورو",         "value": 3094000,    "unit_code": "IRR", "per": "unit",    "market": "آزاد",  "source_time": "2026-12-28T18:09:32+03:30"},
+    {"item": "gold_ounce", "label_fa": "انس طلا",      "value": 3589.48,    "unit_code": "USD", "per": "ounce",   "market": "جهانی", "source_time": "2026-12-28T18:08:57+03:30"}
   ]
 }
